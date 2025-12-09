@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Food Haven</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f7f7f7;
+      color: #333;
+    }
+
+    header {
+      background: #ff914d;
+      padding: 25px;
+      text-align: center;
+      color: white;
+      font-size: 2rem;
+      font-weight: bold;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1000px;
+      margin: 40px auto;
+    }
+
+    .section-title {
+      font-size: 1.8rem;
+      margin-bottom: 10px;
+      border-left: 5px solid #ff914d;
+      padding-left: 10px;
+    }
+
+    .food-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+      transition: 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+    }
+
+    .card img {
+      width: 100%;
+      height: 170px;
+      object-fit: cover;
+    }
+
+    .card h3 {
+      margin: 15px;
+      font-size: 1.3rem;
+    }
+
+    .card p {
+      margin: 0 15px 20px;
+      color: #555;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #ff914d;
+      color: white;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>Food Haven</header>
+
+  <div class="container">
+    <h2 class="section-title">Popular Foods</h2>
+
+    <div class="food-grid">
+      <div class="card">
+        <img src="https://source.unsplash.com/featured/?burger" alt="Burger">
+        <h3>Classic Burger</h3>
+        <p>A juicy beef burger with fresh veggies and cheese.</p>
+      </div>
+
+      <div class="card">
+        <img src="https://source.unsplash.com/featured/?pizza" alt="Pizza">
+        <h3>Italian Pizza</h3>
+        <p>Thin crust pizza topped with melted mozzarella.</p>
+      </div>
+
+      <div class="card">
+        <img src="https://source.unsplash.com/featured/?pasta" alt="Pasta">
+        <h3>Creamy Pasta</h3>
+        <p>Rich and creamy Alfredo pasta with herbs.</p>
+      </div>
+
+      <div class="card">
+        <img src="https://source.unsplash.com/featured/?ramen" alt="Ramen">
+        <h3>Japanese Ramen</h3>
+        <p>Warm broth with noodles, meat, and veggies.</p>
+      </div>
+    </div>
+  </div>
+
+  <footer>© 2025 Food Haven — Made with ♡</footer>
+
+</body>
+</html>
